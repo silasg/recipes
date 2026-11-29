@@ -14,7 +14,7 @@ The fork also includes [operator tools](contrib/README.md) for Space migration, 
 
 ## Using the fork
 
-The maintained and default branch is [`fork/default-unit`](https://github.com/silasg/recipes/tree/fork/default-unit).
+The maintained branch is [`fork/default-unit`](https://github.com/silasg/recipes/tree/fork/default-unit).
 
 Use the fork image with [upstream's Docker installation instructions](https://docs.tandoor.dev/install/docker/):
 
