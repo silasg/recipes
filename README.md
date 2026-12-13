@@ -22,7 +22,7 @@ Use the fork image with [upstream's Docker installation instructions](https://do
 image: ghcr.io/silasg/recipes-fork-default-unit:latest
 ```
 
-Versioned image tags use the upstream version, for example `ghcr.io/silasg/recipes-fork-default-unit:2.7.8`. Images are published for **linux/amd64** and **linux/arm64**.
+Versioned image tags use the upstream version, for example `ghcr.io/silasg/recipes-fork-default-unit:2.7.9`. Images are published for **linux/amd64** and **linux/arm64**.
 
 Upstream release updates are checked weekly. Updates are validated while preserving the fork's changes, then published with Git tags in the form `fork/<upstream-version>/default-unit`. See the [fork image builds](https://github.com/silasg/recipes/actions/workflows/build-fork-docker.yml) for publication status.
 
